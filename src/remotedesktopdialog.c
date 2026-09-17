@@ -30,6 +30,7 @@ struct _RemoteDesktopDialog
   AdwWindow parent;
 
   GtkWidget *accept_button;
+  GtkLabel *heading;
   AdwSwitchRow *allow_remote_interaction_switch;
   AdwSwitchRow *allow_remote_clipboard_switch;
   GtkCheckButton *persist_check;
@@ -147,6 +148,48 @@ on_has_selection_changed (ScreenCastWidget *screen_cast_widget,
   update_button_sensitivity (dialog);
 }
 
+static void
+set_app_id (RemoteDesktopDialog *dialog,
+            const char          *app_id,
+            gboolean             screen_cast)
+{
+  g_autofree char *display_name = NULL;
+  g_autofree char *heading = NULL;
+
+  if (app_id && app_id[0] != '\0')
+    {
+      g_autofree char *desktop_id = NULL;
+      g_autoptr(GAppInfo) info = NULL;
+
+      desktop_id = g_strconcat (app_id, ".desktop", NULL);
+      info = G_APP_INFO (g_desktop_app_info_new (desktop_id));
+      display_name = g_strdup (info ? g_app_info_get_display_name (info) : app_id);
+    }
+
+  if (display_name && screen_cast)
+    {
+      heading = g_strdup_printf (_("%s wants to remotely control your computer and share "
+                                   "your screen. Choose what you'd like to share."),
+                                 display_name);
+    }
+  else if (display_name)
+    {
+      heading = g_strdup_printf (_("%s wants to remotely control your computer."),
+                                 display_name);
+    }
+  else if (screen_cast)
+    {
+      heading = g_strdup (_("An app wants to remotely control your computer and share "
+                            "your screen. Choose what you'd like to share."));
+    }
+  else
+    {
+      heading = g_strdup (_("An app wants to remotely control your computer."));
+    }
+
+  gtk_label_set_label (dialog->heading, heading);
+}
+
 RemoteDesktopDialog *
 remote_desktop_dialog_new (const char *app_id,
                            RemoteDesktopDeviceType device_types,
@@ -173,6 +216,7 @@ remote_desktop_dialog_new (const char *app_id,
       ScreenCastWidget *screen_cast_widget =
         SCREEN_CAST_WIDGET (dialog->screen_cast_widget);
 
+      screen_cast_widget_hide_heading (screen_cast_widget);
       screen_cast_widget_set_allow_multiple (screen_cast_widget,
                                              screen_cast_select->multiple);
       screen_cast_widget_set_source_types (screen_cast_widget,
@@ -182,6 +226,8 @@ remote_desktop_dialog_new (const char *app_id,
                         G_CALLBACK (on_has_selection_changed), dialog);
       gtk_widget_set_visible (GTK_WIDGET (screen_cast_widget), TRUE);
     }
+
+  set_app_id (dialog, app_id, dialog->screen_cast_enable);
 
   if (clipboard_requested)
     {
@@ -252,6 +298,7 @@ remote_desktop_dialog_class_init (RemoteDesktopDialogClass *klass)
 
   gtk_widget_class_set_template_from_resource (widget_class, "/org/freedesktop/portal/desktop/gnome/remotedesktopdialog.ui");
   gtk_widget_class_bind_template_child (widget_class, RemoteDesktopDialog, accept_button);
+  gtk_widget_class_bind_template_child (widget_class, RemoteDesktopDialog, heading);
   gtk_widget_class_bind_template_child (widget_class, RemoteDesktopDialog, allow_remote_interaction_switch);
   gtk_widget_class_bind_template_child (widget_class, RemoteDesktopDialog, allow_remote_clipboard_switch);
   gtk_widget_class_bind_template_child (widget_class, RemoteDesktopDialog, persist_check);

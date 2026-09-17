@@ -641,6 +641,12 @@ screen_cast_widget_set_app_id (ScreenCastWidget *widget,
 }
 
 void
+screen_cast_widget_hide_heading (ScreenCastWidget *widget)
+{
+  gtk_widget_set_visible (widget->heading, FALSE);
+}
+
+void
 screen_cast_widget_set_allow_multiple (ScreenCastWidget *widget,
                                        gboolean          multiple)
 {

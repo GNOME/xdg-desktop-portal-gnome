@@ -63,6 +63,13 @@
                     <property name="spacing">24</property>
 
                     <child>
+                      <object class="GtkLabel" id="heading">
+                        <property name="wrap">True</property>
+                        <property name="justify">center</property>
+                      </object>
+                    </child>
+
+                    <child>
                       <object class="GtkCheckButton" id="persist_check">
                         <property name="visible">False</property>
                         <property name="active">False</property>

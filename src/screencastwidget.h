@@ -31,6 +31,8 @@ G_DECLARE_FINAL_TYPE (ScreenCastWidget, screen_cast_widget,
 void screen_cast_widget_set_app_id (ScreenCastWidget *widget,
                                     const char       *app_id);
 
+void screen_cast_widget_hide_heading (ScreenCastWidget *widget);
+
 void screen_cast_widget_set_allow_multiple (ScreenCastWidget *widget,
                                             gboolean          multiple);
 
