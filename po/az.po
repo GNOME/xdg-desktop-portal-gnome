@@ -6,11 +6,11 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-gnome\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-27 12:03+0000\n"
-"PO-Revision-Date: 2026-10-19 02:28+0300\n"
-"Last-Translator: Ramal Rəhimov <jhoaluman@gmail.com>\n"
-"Language-Team: Azerbaijani <contact@azelinux.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome/issues/\n"
+"POT-Creation-Date: 2026-12-16 13:48+0000\n"
+"PO-Revision-Date: 2026-12-26 04:15+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -63,16 +63,11 @@ msgstr "Şəxsi məlumatlarınız sorğu göndərən tətbiqlə paylaşılsın? 
 msgid "Share Details"
 msgstr "Təfərrüatları paylaş"
 
-#: src/accountdialog.ui:29 src/appchooserdialog.ui:17
-#: src/dynamic-launcher.c:258 src/inputcapturedialog.ui:13
-#: src/remotedesktopdialog.ui:28 src/screencastdialog.ui:31
-#: src/screenshotdialog.ui:29 src/wallpaperdialog.ui:28
+#: src/accountdialog.ui:29 src/appchooserdialog.ui:17 src/dynamic-launcher.c:258 src/inputcapturedialog.ui:13 src/remotedesktopdialog.ui:28 src/screencastdialog.ui:31 src/screenshotdialog.ui:29 src/wallpaperdialog.ui:28
 msgid "_Cancel"
 msgstr "_Ləğv et"
 
-#: src/accountdialog.ui:36 src/inputcapturedialog.ui:21
-#: src/remotedesktopdialog.ui:36 src/screencastdialog.ui:39
-#: src/screenshotdialog.ui:52
+#: src/accountdialog.ui:36 src/inputcapturedialog.ui:21 src/remotedesktopdialog.ui:36 src/screencastdialog.ui:39 src/screenshotdialog.ui:52
 msgid "_Share"
 msgstr "_Paylaş"
 
@@ -107,17 +102,12 @@ msgstr "Tətbiq seçin"
 
 #: src/appchooserdialog.c:370
 #, c-format
-msgid ""
-"No apps installed that can open “%s”. You can find more apps in Software"
-msgstr ""
-"“%s” faylını aça bilən quraşdırılmış tətbiq yoxdur. Proqram təminatı "
-"tətbiqində daha çox tətbiq tapa bilərsiniz"
+msgid "No apps installed that can open “%s”. You can find more apps in Software"
+msgstr "“%s” faylını aça bilən quraşdırılmış tətbiq yoxdur. Proqram təminatı tətbiqində daha çox tətbiq tapa bilərsiniz"
 
 #: src/appchooserdialog.c:375
 msgid "No suitable app installed. You can find more apps in Software."
-msgstr ""
-"Uyğun tətbiq quraşdırılmayıb. Proqram təminatı tətbiqində daha çox tətbiq "
-"tapa bilərsiniz."
+msgstr "Uyğun tətbiq quraşdırılmayıb. Proqram təminatı tətbiqində daha çox tətbiq tapa bilərsiniz."
 
 #: src/appchooserdialog.ui:5
 msgid "Open With"
@@ -184,19 +174,37 @@ msgstr "Bu seçimi _yadda saxla"
 msgid "Allow Remote _Input Capturing"
 msgstr "Uzaqdan _daxiletmənin ələ keçirilməsinə icazə ver"
 
-#: src/inputcapturedialog.ui:93 src/remotedesktopdialog.ui:93
+#: src/inputcapturedialog.ui:93 src/remotedesktopdialog.ui:100
 msgid "Allow _Clipboard Access"
 msgstr "_Mübadilə buferinə çıxışa icazə ver"
+
+#: src/remotedesktopdialog.c:171
+#, c-format
+msgid "%s wants to remotely control your computer and share your screen. Choose what you'd like to share."
+msgstr "%s kompüterinizi uzaqdan idarə etmək və ekranınızı paylaşmaq istəyir. Nəyi paylaşmaq istədiyinizi seçin."
+
+#: src/remotedesktopdialog.c:177
+#, c-format
+msgid "%s wants to remotely control your computer."
+msgstr "%s kompüterinizi uzaqdan idarə etmək istəyir."
+
+#: src/remotedesktopdialog.c:182
+msgid "An app wants to remotely control your computer and share your screen. Choose what you'd like to share."
+msgstr "Bir tətbiq kompüterinizi uzaqdan idarə etmək və ekranınızı paylaşmaq istəyir. Nəyi paylaşmaq istədiyinizi seçin."
+
+#: src/remotedesktopdialog.c:187
+msgid "An app wants to remotely control your computer."
+msgstr "Bir tətbiq kompüterinizi uzaqdan idarə etmək istəyir."
 
 #: src/remotedesktopdialog.ui:7
 msgid "Remote Desktop"
 msgstr "Uzaq masaüstü"
 
-#: src/remotedesktopdialog.ui:70
+#: src/remotedesktopdialog.ui:77
 msgid "_Remember This Selection"
 msgstr "Bu seçimi _yadda saxla"
 
-#: src/remotedesktopdialog.ui:85
+#: src/remotedesktopdialog.ui:92
 msgid "Allow Remote _Interaction"
 msgstr "Uzaqdan _qarşılıqlı əlaqəyə icazə ver"
 
@@ -215,8 +223,7 @@ msgstr "%s ekranınızı paylaşmaq istəyir. Nəyi paylaşmaq istədiyinizi se�
 
 #: src/screencastwidget.c:637
 msgid "An app wants to share your screen. Choose what you'd like to share."
-msgstr ""
-"Bir tətbiq ekranınızı paylaşmaq istəyir. Nəyi paylaşmaq istədiyinizi seçin."
+msgstr "Bir tətbiq ekranınızı paylaşmaq istəyir. Nəyi paylaşmaq istədiyinizi seçin."
 
 #: src/screencastwidget.ui:46
 msgid "_Window"
@@ -283,7 +290,7 @@ msgstr "_Göstəricini daxil et"
 msgid "Include Window _Border"
 msgstr "Pəncərə _çərçivəsini daxil et"
 
-#: src/settings.c:362
+#: src/settings.c:448
 msgid "Requested setting not found"
 msgstr "Tələb olunan tənzimləmə tapılmadı"
 
