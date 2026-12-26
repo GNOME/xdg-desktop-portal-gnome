@@ -1,14 +1,14 @@
 # Azerbaijani translation for xdg-desktop-portal-gnome.
 # Copyright (C) 2026 xdg-desktop-portal-gnome's COPYRIGHT HOLDER
 # This file is distributed under the same license as the xdg-desktop-portal-gnome package.
-# Ramal Rahimov <jhoaluman@gmail.com>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: xdg-desktop-portal-gnome\n"
+"Project-Id-Version: xdg-desktop-portal-gnome gnome-50\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome/issues/\n"
 "POT-Creation-Date: 2026-12-16 13:48+0000\n"
-"PO-Revision-Date: 2026-12-26 04:15+0300\n"
+"PO-Revision-Date: 2026-12-26 04:35+0300\n"
 "Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
 "Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
@@ -23,7 +23,7 @@ msgstr "Portal"
 
 #: src/access.c:203
 msgid "Deny"
-msgstr "İmtina et"
+msgstr "Rədd et"
 
 #: src/access.c:206
 msgid "Allow"
@@ -35,7 +35,7 @@ msgstr "Şəkil seçin"
 
 #: src/accountdialog.c:161
 msgid "Cancel"
-msgstr "Ləğv et"
+msgstr "İmtina et"
 
 #: src/accountdialog.c:162
 msgid "Select"
@@ -65,7 +65,7 @@ msgstr "Təfərrüatları paylaş"
 
 #: src/accountdialog.ui:29 src/appchooserdialog.ui:17 src/dynamic-launcher.c:258 src/inputcapturedialog.ui:13 src/remotedesktopdialog.ui:28 src/screencastdialog.ui:31 src/screenshotdialog.ui:29 src/wallpaperdialog.ui:28
 msgid "_Cancel"
-msgstr "_Ləğv et"
+msgstr "İ_mtina et"
 
 #: src/accountdialog.ui:36 src/inputcapturedialog.ui:21 src/remotedesktopdialog.ui:36 src/screencastdialog.ui:39 src/screenshotdialog.ui:52
 msgid "_Share"
@@ -85,11 +85,11 @@ msgstr "İstifadəçi adı"
 
 #: src/appchooserdialog.c:176
 msgid "_OK"
-msgstr "_OK"
+msgstr "_Oldu"
 
 #: src/appchooserdialog.c:195
 msgid "Failed to start Software"
-msgstr "Proqram təminatı tətbiqini başlatmaq mümkün olmadı"
+msgstr "“Proqramlar” tətbiqini başlatmaq mümkün olmadı"
 
 #: src/appchooserdialog.c:348
 #, c-format
@@ -103,11 +103,11 @@ msgstr "Tətbiq seçin"
 #: src/appchooserdialog.c:370
 #, c-format
 msgid "No apps installed that can open “%s”. You can find more apps in Software"
-msgstr "“%s” faylını aça bilən quraşdırılmış tətbiq yoxdur. Proqram təminatı tətbiqində daha çox tətbiq tapa bilərsiniz"
+msgstr "“%s” faylını aça bilən quraşdırılmış tətbiq yoxdur. “Proqramlar” tətbiqində daha çox tətbiq tapa bilərsiniz"
 
 #: src/appchooserdialog.c:375
 msgid "No suitable app installed. You can find more apps in Software."
-msgstr "Uyğun tətbiq quraşdırılmayıb. Proqram təminatı tətbiqində daha çox tətbiq tapa bilərsiniz."
+msgstr "Uyğun tətbiq quraşdırılmayıb. “Proqramlar” tətbiqində daha çox tətbiq tapa bilərsiniz."
 
 #: src/appchooserdialog.ui:5
 msgid "Open With"
@@ -123,7 +123,7 @@ msgstr "Əlçatan tətbiq yoxdur"
 
 #: src/appchooserdialog.ui:76
 msgid "_Find More in Software"
-msgstr "Proqram təminatında _daha çox tap"
+msgstr "“Proqramlar”da daha çoxunu _tap"
 
 #: src/dynamic-launcher.c:250
 msgid "Create Web App"
@@ -156,15 +156,15 @@ msgstr "Sənədləşdirilməmiş qısayol"
 #: src/inputcapturedialog.c:122
 #, c-format
 msgid "The application %s wants to capture input events"
-msgstr "%s tətbiqi daxiletmə hadisələrini ələ keçirmək istəyir"
+msgstr "%s tətbiqi daxiletmə hadisələrini tutmaq istəyir"
 
 #: src/inputcapturedialog.c:127
 msgid "An application wants to capture input events"
-msgstr "Bir tətbiq daxiletmə hadisələrini ələ keçirmək istəyir"
+msgstr "Bir tətbiq daxiletmə hadisələrini tutmaq istəyir"
 
 #: src/inputcapturedialog.ui:7
 msgid "Capture Input"
-msgstr "Daxiletməni ələ keçir"
+msgstr "Daxiletməni tut"
 
 #: src/inputcapturedialog.ui:63 src/screencastwidget.ui:17
 msgid "_Remember this selection"
@@ -172,11 +172,11 @@ msgstr "Bu seçimi _yadda saxla"
 
 #: src/inputcapturedialog.ui:80
 msgid "Allow Remote _Input Capturing"
-msgstr "Uzaqdan _daxiletmənin ələ keçirilməsinə icazə ver"
+msgstr "Uzaqdan _daxiletmənin tutulmasına icazə ver"
 
 #: src/inputcapturedialog.ui:93 src/remotedesktopdialog.ui:100
 msgid "Allow _Clipboard Access"
-msgstr "_Mübadilə buferinə çıxışa icazə ver"
+msgstr "_Mübadilə buferinə girişə icazə ver"
 
 #: src/remotedesktopdialog.c:171
 #, c-format
@@ -206,7 +206,7 @@ msgstr "Bu seçimi _yadda saxla"
 
 #: src/remotedesktopdialog.ui:92
 msgid "Allow Remote _Interaction"
-msgstr "Uzaqdan _qarşılıqlı əlaqəyə icazə ver"
+msgstr "Uzaqdan _idarəetməyə icazə ver"
 
 #: src/screencastdialog.ui:5
 msgid "Share Screen"
@@ -236,15 +236,15 @@ msgstr "_Ekran"
 #: src/screenshotdialog.c:430
 #, c-format
 msgid "Share this screenshot with %s?"
-msgstr "Bu ekran şəkli %s ilə paylaşılsın?"
+msgstr "Bu ekran görüntüsü %s ilə paylaşılsın?"
 
 #: src/screenshotdialog.c:434
 msgid "Share this screenshot with the requesting app?"
-msgstr "Bu ekran şəkli sorğu göndərən tətbiqlə paylaşılsın?"
+msgstr "Bu ekran görüntüsü sorğu göndərən tətbiqlə paylaşılsın?"
 
 #: src/screenshotdialog.ui:9
 msgid "Screenshot"
-msgstr "Ekran şəkli"
+msgstr "Ekran görüntüsü"
 
 #: src/screenshotdialog.ui:45
 msgid "_Options…"
@@ -252,15 +252,15 @@ msgstr "_Seçimlər…"
 
 #: src/screenshotdialog.ui:70
 msgid "Take _Screenshot"
-msgstr "Ekran _şəkli çək"
+msgstr "_Ekran görüntüsü çək"
 
 #: src/screenshotdialog.ui:131
 msgid "Take Screenshot"
-msgstr "Ekran şəkli çək"
+msgstr "Ekran görüntüsü çək"
 
 #: src/screenshotdialog.ui:141
 msgid "Grab Whole Sc_reen"
-msgstr "Bütün _ekranı çək"
+msgstr "_Bütün ekranı çək"
 
 #: src/screenshotdialog.ui:151
 msgid "Grab Current _Window"
@@ -268,11 +268,11 @@ msgstr "Cari _pəncərəni çək"
 
 #: src/screenshotdialog.ui:161
 msgid "Select _Area to Grab"
-msgstr "Çəkiləcək _sahəni seçin"
+msgstr "Çəkiləcək _sahəni seç"
 
 #: src/screenshotdialog.ui:173
 msgid "Grab after a _delay of"
-msgstr "Bu _gecikmədən sonra çək:"
+msgstr "Çəkilişdən əvvəl _gecikmə:"
 
 #: src/screenshotdialog.ui:184
 msgid "seconds"
@@ -284,11 +284,11 @@ msgstr "Effektlər"
 
 #: src/screenshotdialog.ui:203
 msgid "Include _Pointer"
-msgstr "_Göstəricini daxil et"
+msgstr "Siçan _göstəricisini daxil et"
 
 #: src/screenshotdialog.ui:211
 msgid "Include Window _Border"
-msgstr "Pəncərə _çərçivəsini daxil et"
+msgstr "Pəncərə _haşiyəsini daxil et"
 
 #: src/settings.c:448
 msgid "Requested setting not found"
@@ -301,15 +301,15 @@ msgstr "Seriya nömrəsi"
 #: src/usbdialog.c:211
 #, c-format
 msgid "%s wants to access the following USB devices"
-msgstr "%s aşağıdakı USB qurğularına çıxış əldə etmək istəyir"
+msgstr "%s aşağıdakı USB cihazlarına giriş istəyir"
 
 #: src/usbdialog.c:216
 msgid "An app wants to access the following USB devices"
-msgstr "Bir tətbiq aşağıdakı USB qurğularına çıxış əldə etmək istəyir"
+msgstr "Bir tətbiq aşağıdakı USB cihazlarına giriş istəyir"
 
 #: src/usbdialog.c:276
 msgid "Unknown device"
-msgstr "Naməlum qurğu"
+msgstr "Naməlum cihaz"
 
 #: src/usbdialog.c:277
 msgid "Unknown vendor"
@@ -317,11 +317,11 @@ msgstr "Naməlum istehsalçı"
 
 #: src/usbdialog.ui:8
 msgid "Device Access"
-msgstr "Qurğuya çıxış"
+msgstr "Cihaza giriş"
 
 #: src/usbdialog.ui:31
 msgid "_Deny"
-msgstr "_İmtina et"
+msgstr "_Rədd et"
 
 #: src/usbdialog.ui:40
 msgid "_Allow"
@@ -329,7 +329,7 @@ msgstr "_İcazə ver"
 
 #: src/usbdialog.ui:90
 msgid "Failed to display USB device"
-msgstr "USB qurğusunu göstərmək mümkün olmadı"
+msgstr "USB cihazını göstərmək mümkün olmadı"
 
 #: src/wallpaperdialog.ui:8
 msgid "Set Background"
