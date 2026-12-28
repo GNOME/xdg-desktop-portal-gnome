@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/xdg-desktop-portal-"
 "gnome/issues/\n"
 "POT-Creation-Date: 2026-12-16 13:48+0000\n"
-"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"PO-Revision-Date: 2026-12-28 23:30+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
 "Language: lv\n"
@@ -197,25 +197,25 @@ msgid ""
 "%s wants to remotely control your computer and share your screen. Choose "
 "what you'd like to share."
 msgstr ""
-"%s vēlas attāli vadīt jūsu datoru un kopīgot jūsu ekrānu. Izvēlieties, ko "
+"%s vēlas attālināti vadīt jūsu datoru un kopīgot jūsu ekrānu. Izvēlieties, ko "
 "vēlaties kopīgot."
 
 #: src/remotedesktopdialog.c:177
 #, c-format
 msgid "%s wants to remotely control your computer."
-msgstr "%s vēlas attāli vadīt jūsu datoru."
+msgstr "%s vēlas attālināti vadīt jūsu datoru."
 
 #: src/remotedesktopdialog.c:182
 msgid ""
 "An app wants to remotely control your computer and share your screen. Choose "
 "what you'd like to share."
 msgstr ""
-"Lietotne vēlas attāli vadīt jūsu datoru un kopīgot jūsu ekrānu. Izvēlieties, "
+"Lietotne vēlas attālināti vadīt jūsu datoru un kopīgot jūsu ekrānu. Izvēlieties, "
 "ko vēlaties kopīgot."
 
 #: src/remotedesktopdialog.c:187
 msgid "An app wants to remotely control your computer."
-msgstr "Lietotne vēlas attāli vadīt jūsu datoru."
+msgstr "Lietotne vēlas attālināti vadīt jūsu datoru."
 
 #: src/remotedesktopdialog.ui:7
 msgid "Remote Desktop"
